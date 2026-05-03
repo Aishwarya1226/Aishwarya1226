@@ -24,7 +24,6 @@ Results-driven IT Recruiter with experience in full-cycle hiring, niche panel on
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linkedin,gmail,github,vscode" />
 </p>
 
 - End-to-End IT Recruitment  
